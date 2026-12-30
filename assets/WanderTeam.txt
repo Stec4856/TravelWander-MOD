@@ -1,0 +1,180 @@
+# 字段：id=队伍唯一ID 请勿冲突 name=队伍展示名字 unlock=队伍是否可用
+# 字段：plant=植物ID  suncost=自定义消耗 -1默认  cooldown=自定义冷却 -1默认  durability=自定义耐久 -1默认（20）  info=描述信息 不填为无
+{
+  "id": "Team_11",
+  //解锁条件：初始解锁
+  "name": "前院守卫",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1030, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1105, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 2, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1013, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 3, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" }
+  ]
+}
+{
+  "id": "Team_12",
+  //解锁条件：首次进入流浪模式
+  "name": "蘑菇岛",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1031, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1031, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1037, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1070, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 9, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 9, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 211, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" }
+  ]
+}
+{
+  "id": "Team_13",
+  //解锁条件：完成新手教程
+  "name": "泳池激斗",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1033, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1033, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1347, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1053, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1050, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 17, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 16, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+  ]
+}
+{
+  "id": "Team_14",
+  //解锁条件：完成新手教程
+  "name": "雾中人",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1077, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1031, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1081, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1191, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 20, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1100, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 211, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+  ]
+}
+{
+  "id": "Team_15",
+  //解锁条件：通关第一章
+  "name": "死从天降",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1111, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1111, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1121, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 24, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1128, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1145, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1508, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+  ]
+}
+{
+  "id": "Team_16",
+  //解锁条件：通关第一章
+  "name": "冬日小队",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1223, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1223, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 36, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1247, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1227, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 44, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 39, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+  ]
+}
+{
+  "id": "Team_21",
+  //解锁条件：使用“前院守卫”完成第三章
+  "name": "加特林机枪",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1032, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 18, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1283, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1422, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1422, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" }
+}
+{
+  "id": "Team_22",
+  //解锁条件：使用“蘑菇岛”完成第三章
+  "name": "菌海阵线",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1031, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1031, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1018, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1018, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 211, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1021, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+    { "plant": 1036, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" }
+}
+{
+  "id": "Team_23",
+  //解锁条件：使用“泳池激斗”完成第三章
+  "name": "两栖突击",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1077, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1047, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1353, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1395, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1175, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1238, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+  ]
+}
+{
+  "id": "Team_24",
+  //解锁条件：使用“雾中人”完成第三章
+  "name": "看星星",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1033, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1084, "suncost": -1, "cooldown": -1, "durability": 10, "info": "给了额外耐久 尽情享受吧" },
+	{ "plant": 1094, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1096, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 23, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 23, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1002, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+  ]
+}
+{
+  "id": "Team_25",
+  //解锁条件：使用“死从天降”完成第三章
+  "name": "重装小队",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1187, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1184, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1184, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1120, "suncost": -1, "cooldown": -1, "durability": 10, "info": "以防你不知道，紫卡能直接种植了" },
+	{ "plant": 1113, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1113, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1116, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+  ]
+}
+{
+  "id": "Team_26",
+  //解锁条件：使用“冬日小队”完成第三章
+  "name": "苔原行者",
+  "unlock": true,
+  "seeds": [
+    { "plant": 1226, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1226, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1217, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1258, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 1222, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 10, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+	{ "plant": 10, "suncost": -1, "cooldown": -1, "durability": -1, "info": "" },
+  ]
+}

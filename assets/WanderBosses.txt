@@ -1,0 +1,581 @@
+# Boss 组配置：只在【旗帜波】和【最后一波】刷
+# 字段：id=组ID  name=名称  tier=强度档
+#       zombies: zombie=僵尸ID  count=数量  mult=血量倍率  spawn=flag(每10波)/end(最后一波)
+#                increase=每面旗数量递增：第 i 面旗刷 count+increase*i（count 可为负 → 前面几面旗不刷）
+//T1
+{
+  "id": "T1Boss_0",
+  "name": "巨人海",
+  "tier": 1,
+  "zombies": [
+    { "zombie": 35, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 0 },  // 巨人僵尸
+    { "zombie": 36, "count": 0, "mult": 1.0, "spawn": "flag", "increase": 2 },  // 红眼巨人僵尸
+	{ "zombie": 37, "count": 10, "mult": 1.0, "spawn": "flag", "increase": 10 },  // 小鬼僵尸
+	{ "zombie": 43, "count": 10, "mult": 0.5, "spawn": "end", "increase": 0 , "size": 0.75},  // 武装巨人僵尸
+  ]
+}
+{
+  "id": "T1Boss_1",
+  "name": "橄榄球队",
+  "tier": 1,
+  "zombies": [
+    { "zombie": 66, "count": 1, "mult": 1.0, "spawn": "flag"},  // 旗帜橄榄球队长
+    { "zombie": 9, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 2 },  // 橄榄球僵尸
+    { "zombie": 109, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1 },  // 橄榄高坚果僵尸
+    { "zombie": 118, "count": 3, "mult": 1.0, "spawn": "end" },  // 机枪橄榄球僵尸
+    { "zombie": 303, "count": 3, "mult": 0.5, "spawn": "end" }  // 黑橄榄僵尸
+  ]
+}
+{
+  "id": "T1Boss_2",
+  "name": "樱桃季节",
+  "tier": 1,
+  "zombies": [
+    { "zombie": 104, "count": 4, "mult": 1.0, "spawn": "flag", "increase": 2 },  // 樱桃读报僵尸
+    { "zombie": 130, "count": 4, "mult": 1.0, "spawn": "flag", "increase": 2 },  // 机枪射手僵尸
+    { "zombie": 203, "count": 3, "mult": 0.5, "spawn": "end" }  // 樱桃机枪读报僵尸
+  ]
+}
+{
+  "id": "T1Boss_3",
+  "name": "黑曜石岩柱",
+  "tier": 1,
+  "zombies": [
+    { "zombie": 127, "count": 3, "mult": 0.35, "spawn": "flag", "increase": 2 },  // 黑曜石高坚果僵尸
+  ]
+}
+{
+  "id": "T1Boss_4",
+  "name": "内部敌人",
+  "tier": 1,
+  "zombies": [
+	{ "zombie": 114, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 武装铁桶豌豆僵尸
+    { "zombie": 115, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 1},  // 窝瓜僵尸
+	{ "zombie": 128, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 0},  // 阳光坚果僵尸
+	{ "zombie": 80, "count": 2, "mult": 2.0, "spawn": "flag", "increase": 1},  // 超时空撑杆僵尸
+	{ "zombie": 130, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 3},  // 机枪射手僵尸
+	{ "zombie": 133, "count": 1, "mult": 1.0, "spawn": "flag", "increase": 0},  // 猫瓜僵尸
+	{ "zombie": 117, "count": 2, "mult": 1.0, "spawn": "end",},  // 辣椒僵尸
+	{ "zombie": 120, "count": 1, "mult": 2.0, "spawn": "end", "size": 1.5},  // 毁灭菇僵尸
+  ]
+}
+{
+  "id": "T1Boss_5",
+  "name": "交通管制",
+  "tier": 1,
+  "zombies": [
+    { "zombie": 2, "count": 10, "mult": 1, "spawn": "flag", "increase": 15},  // 路障僵尸
+	{ "zombie": 87, "count": 4, "mult": 1.5, "spawn": "flag", "increase": 5,},  // 复合路障僵尸
+  ]
+}
+//T2
+{
+  "id": "T2Boss_0",
+  "name": "武装巨人",
+  "tier": 2,
+  "zombies": [
+    { "zombie": 36, "count": 0, "mult": 1.0, "spawn": "flag", "increase": 2},  // 红眼巨人僵尸
+	{ "zombie": 122, "count": 0, "mult": 1.0, "spawn": "flag", "increase": 2},  // 蓝眼巨人僵尸
+	{ "zombie": 123, "count": 0, "mult": 1.0, "spawn": "flag", "increase": 2},  // 绿眼巨人僵尸
+	{ "zombie": 124, "count": 0, "mult": 1.0, "spawn": "flag", "increase": 2},  // 黄眼巨人僵尸
+    { "zombie": 43, "count": 1, "mult": 0.65, "spawn": "end", "size": 0.8},  // 武装巨人僵尸
+  ]
+}
+{
+  "id": "T2Boss_1",
+  "name": "机械突击",
+  "tier": 2,
+  "zombies": [
+    { "zombie": 38, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 3},  // 机械巨人僵尸
+	{ "zombie": 39, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 2},  // 红眼机械巨人僵尸
+	{ "zombie": 40, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 0},  // 机械保龄球僵尸
+  ]
+}
+{
+  "id": "T2Boss_2",
+  "name": "恶灵附身",
+  "tier": 2,
+  "zombies": [
+	//{ "zombie": 120, "count": 3, "mult": 3.0, "spawn": "flag", "increase": 0, "size": 1.2},
+    { "zombie": 72, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 咒梯僵尸
+	{ "zombie": 253, "count": 1, "mult": 1.0, "spawn": "flag", "increase": 1},  // 黑袍小丑王
+	{ "zombie": 225, "count": 0, "mult": 1.0, "spawn": "flag", "increase": 3},  // 机枪黑橄榄僵尸
+	{ "zombie": 256, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 旗帜黑橄榄武士
+	{ "zombie": 252, "count": 1, "mult": 1.0, "spawn": "end"},  // 机枪黑橄榄骑兵团长
+  ]
+}
+{
+  "id": "T2Boss_3",
+  "name": "【空军】狂乱马戏",
+  "tier": 2,
+  "zombies": [
+    { "zombie": 209, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 3},  // 小丑跳跳王
+	{ "zombie": 206, "count": 8, "mult": 1.0, "spawn": "flag", "increase": 8},  // 迷你基洛夫
+	
+  ]
+}
+{
+  "id": "T2Boss_4",
+  "name": "【空军】悖论引擎",
+  "tier": 2,
+  "zombies": [
+    { "zombie": 52, "count": 3, "mult": 3, "spawn": "flag", "increase": 2},  // 超时空豌豆射手僵尸
+	{ "zombie": 80, "count": 3, "mult": 3, "spawn": "flag", "increase": 2},  // 超时空撑杆僵尸
+	{ "zombie": 250, "count": 1, "mult": 1, "spawn": "flag", "increase": 1},  // 超时空气球僵尸
+  ]
+}
+{
+  "id": "T2Boss_5",
+  "name": "阿尔法前锋",
+  "tier": 2,
+  "zombies": [
+    { "zombie": 226, "count": 2, "mult": 0.5 "spawn": "flag", "increase": 2},  // 见习阿尔法小队
+	{ "zombie": 246, "count": 1, "mult": 0.5, "spawn": "flag", "increase": 0},  // 阿尔法狙击手
+	{ "zombie": 246, "count": 2, "mult": 0.5, "spawn": "end",},  // 阿尔法狙击手
+  ]
+}
+
+//T3
+{
+  "id": "T3Boss_0",
+  "name": "黑曜石巨人",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 127, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 3},  // 黑曜石高坚果僵尸
+	{ "zombie": 212, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极黑曜石巨人
+  ]
+}
+{
+  "id": "T3Boss_1",
+  "name": "渊海三叉戟",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 315, "count": 5, "mult": 0.5, "spawn": "flag", "increase": 5},  // 橄榄三叉戟僵尸
+	{ "zombie": 218, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极渊海三叉戟
+  ]
+}
+{
+  "id": "T3Boss_2",
+  "name": "机械保龄球",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 38, "count": 3, "mult": 3.0, "spawn": "flag", "increase": 2},  // 机械巨人僵尸
+	{ "zombie": 40, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 0},  // 机械保龄球僵尸
+	{ "zombie": 219, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极机械保龄球
+  ]
+}
+{
+  "id": "T3Boss_3",
+  "name": "黑橄榄将军",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 256, "count": 3., "mult": 1.0, "spawn": "flag", "increase": 3},  // 旗帜黑橄榄武士
+	{ "zombie": 257, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 黑橄榄高坚果武士团长
+	{ "zombie": 220, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极黑橄榄将军
+  ]
+}
+{
+  "id": "T3Boss_4",
+  "name": "【空军】裂空机甲",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 245, "count": 2, "mult": 0.5, "spawn": "flag", "increase": 2},  // 特种机械飞碟
+	{ "zombie": 221, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极鱼型裂空机甲
+  ]
+}
+{
+  "id": "T3Boss_5",
+  "name": "舞台巡演车",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 201, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 舞王冰车僵尸
+	{ "zombie": 222, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极舞台巡演车
+  ]
+}
+{
+  "id": "T3Boss_6",
+  "name": "Z教授",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 102, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 5},  // 超级樱桃射手僵尸
+	{ "zombie": 223, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极Z教授
+  ]
+}
+{
+  "id": "T3Boss_7",
+  "name": "玩偶匣皇后",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 30, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 5},  // 小丑王僵尸
+	{ "zombie": 224, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极玩偶匣皇后
+  ]
+}
+{
+  "id": "T3Boss_8",
+  "name": "雪原女皇",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 84, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 5},  // 雪原僵尸
+	{ "zombie": 49, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 雪枪僵尸
+	{ "zombie": 50, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 雪盾僵尸
+	{ "zombie": 51, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 3},  // 雪叉僵尸
+	{ "zombie": 228, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极雪原女皇
+  ]
+}
+{
+  "id": "T3Boss_9",
+  "name": "黑橄榄大帅",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 225, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 2},  // 机枪黑橄榄僵尸
+	{ "zombie": 252, "count": 1, "mult": 1.0, "spawn": "flag", "increase": 0},  // 机枪黑橄榄骑兵团长
+	{ "zombie": 229, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极黑橄榄大帅
+  ]
+}
+{
+  "id": "T3Boss_10",
+  "name": "小鬼国王",
+  "tier": 3,
+  "zombies": [
+	{ "zombie": 37, "count": 10, "mult": 1.0, "spawn": "flag", "increase": 0},  // 小鬼僵尸
+	{ "zombie": 231, "count": 1, "mult": 0.35, "spawn": "end",},  // <BOSS>黑橄榄大帅
+  ]
+}
+{
+  "id": "T3Boss_11",
+  "name": "阿尔法小队",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 246, "count": 2, "mult": 0.5, "spawn": "flag", "increase": 2},  // 阿尔法狙击手
+	{ "zombie": 243, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极阿尔法小队
+  ]
+}
+{
+  "id": "T3Boss_12",
+  "name": "万年不化骨",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 208, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 3},  // 千年尸王
+	{ "zombie": 244, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极万年不化骨
+  ]
+}
+{
+  "id": "T3Boss_13",
+  "name": "古鲸骑士",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 106, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 5},  // 铁桶坚果僵尸
+	{ "zombie": 108, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 5},  // 铁桶豌豆僵尸
+	{ "zombie": 249, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极古鲸骑士
+  ]
+}
+{
+  "id": "T3Boss_14",
+  "name": "僵尸火红莲",
+  "tier": 3,
+  "zombies": [
+    { "zombie": 90, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 0},  // 红眼僵尸保龄球
+	{ "zombie": 88, "count": 0, "mult": 1.0, "spawn": "flag", "increase": 3},  // 僵尸巨象
+	{ "zombie": 259, "count": 1, "mult": 0.35, "spawn": "end",},  // 究极僵尸火红莲
+  ]
+}
+//T4
+{
+  "id": "T4Boss_0",
+  "name": "黑曜石巨人",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 36, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 红眼巨人僵尸
+	{ "zombie": 122, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 蓝眼巨人僵尸
+	{ "zombie": 123, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 绿眼巨人僵尸
+	{ "zombie": 124, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 黄眼巨人僵尸
+	{ "zombie": 212, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极黑曜石巨人
+  ]
+}
+{
+  "id": "T4Boss_1",
+  "name": "渊海三叉戟",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 202, "count": 5, "mult": 0.5, "spawn": "flag", "increase": 2},  // 超级三叉戟僵尸
+	{ "zombie": 218, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极渊海三叉戟
+  ]
+}
+{
+  "id": "T4Boss_2",
+  "name": "机械保龄球",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 39, "count": 3, "mult": 3.0, "spawn": "flag", "increase": 2},  // 红眼机械巨人僵尸
+	{ "zombie": 210, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 0},  // 超级机械保龄球
+	{ "zombie": 219, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极机械保龄球
+  ]
+}
+{
+  "id": "T4Boss_3",
+  "name": "黑橄榄将军",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 204, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 黑橄榄高坚果僵尸
+	{ "zombie": 220, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极黑橄榄将军
+  ]
+}
+{
+  "id": "T4Boss_4",
+  "name": "【空军】裂空机甲",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 327, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 1},  // 基洛夫轰炸飞艇
+	{ "zombie": 221, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极鱼型裂空机甲
+  ]
+}
+{
+  "id": "T4Boss_5",
+  "name": "舞台巡演车",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 201, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 舞王冰车僵尸
+	{ "zombie": 207, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 舞王指挥官
+	{ "zombie": 222, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极舞台巡演车
+  ]
+}
+{
+  "id": "T4Boss_6",
+  "name": "Z教授",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 203, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 樱桃机枪读报僵尸
+	{ "zombie": 302, "count": 1, "mult": 0.25, "spawn": "flag", "increase": 0},  // 樱桃机枪硕士僵尸
+	{ "zombie": 223, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极Z教授
+  ]
+}
+{
+  "id": "T4Boss_7",
+  "name": "玩偶匣皇后",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 209, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 0},  // 小丑跳跳王
+	{ "zombie": 224, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极玩偶匣皇后
+  ]
+}
+{
+  "id": "T4Boss_8",
+  "name": "雪原女皇",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 84, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 5},  // 雪原僵尸
+	{ "zombie": 49, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 雪枪僵尸
+	{ "zombie": 50, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 雪盾僵尸
+	{ "zombie": 51, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 3},  // 雪叉僵尸
+	{ "zombie": 57, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 0},  // 雪兽王
+	{ "zombie": 228, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极雪原女皇
+  ]
+}
+{
+  "id": "T4Boss_9",
+  "name": "黑橄榄大帅",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 225, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 机枪黑橄榄僵尸
+	{ "zombie": 229, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极黑橄榄大帅
+  ]
+}
+{
+  "id": "T4Boss_10",
+  "name": "小鬼国王",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 37, "count": 15, "mult": 1.0, "spawn": "flag", "increase": 0},  // 小鬼僵尸
+	{ "zombie": 231, "count": 1, "mult": 0.5, "spawn": "end",},  // <BOSS>黑橄榄大帅
+  ]
+}
+{
+  "id": "T4Boss_11",
+  "name": "阿尔法小队",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 226, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 0},  // 见习阿尔法小队
+	{ "zombie": 243, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极阿尔法小队
+  ]
+}
+{
+  "id": "T4Boss_12",
+  "name": "万年不化骨",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 330, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 百年毛僵
+	{ "zombie": 244, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极万年不化骨
+  ]
+}
+{
+  "id": "T4Boss_13",
+  "name": "【空军】古鲸骑士",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 336, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 黑橄榄战象
+	{ "zombie": 249, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极古鲸骑士
+  ]
+}
+{
+  "id": "T4Boss_14",
+  "name": "僵尸火红莲",
+  "tier": 4,
+  "zombies": [
+    { "zombie": 129, "count": 0, "mult": 3.0, "spawn": "flag", "increase": 1},  // 阳光帝果僵尸
+	{ "zombie": 130, "count": 3, "mult": 10, "spawn": "flag", "increase": 1},  // 机枪射手僵尸
+	{ "zombie": 259, "count": 1, "mult": 0.5, "spawn": "end",},  // 究极僵尸火红莲
+  ]
+}
+//T5
+{
+  "id": "T5Boss_0",
+  "name": "黑曜石巨人",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 36, "count": 2, "mult": 2.0, "spawn": "flag", "increase": 1},  // 红眼巨人僵尸
+	{ "zombie": 122, "count": 2, "mult": 2.0, "spawn": "flag", "increase": 1},  // 蓝眼巨人僵尸
+	{ "zombie": 123, "count": 2, "mult": 2.0, "spawn": "flag", "increase": 1},  // 绿眼巨人僵尸
+	{ "zombie": 124, "count": 2, "mult": 2.0, "spawn": "flag", "increase": 1},  // 黄眼巨人僵尸
+	{ "zombie": 212, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极黑曜石巨人
+  ]
+}
+{
+  "id": "T5Boss_1",
+  "name": "渊海三叉戟",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 315, "count": 5, "mult": 0.5, "spawn": "flag", "increase": 3},  // 橄榄三叉戟僵尸
+	{ "zombie": 216, "count": 3, "mult": 0.5, "spawn": "flag", "increase": 2},  // 三叉戟冲车
+	{ "zombie": 218, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极渊海三叉戟
+  ]
+}
+{
+  "id": "T5Boss_2",
+  "name": "机械保龄球",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 39, "count": 5, "mult": 2.0, "spawn": "flag", "increase": 2},  // 红眼机械巨人僵尸
+	{ "zombie": 210, "count": 3, "mult": 2.0, "spawn": "flag", "increase": 1},  // 超级机械保龄球
+	{ "zombie": 219, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极机械保龄球
+  ]
+}
+{
+  "id": "T5Boss_3",
+  "name": "黑橄榄将军",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 204, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 黑橄榄高坚果僵尸
+	{ "zombie": 305, "count": 1, "mult": 1.0, "spawn": "flag", "increase": 0},  // 黑橄榄副将
+	{ "zombie": 220, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极黑橄榄将军
+  ]
+}
+{
+  "id": "T5Boss_4",
+  "name": "【空军】裂空机甲",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 329, "count": 2, "mult": 1.0, "spawn": "end",},  // 航空引导者飞艇
+	{ "zombie": 327, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 2},  // 基洛夫轰炸飞艇
+	{ "zombie": 221, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极鱼型裂空机甲
+  ]
+}
+{
+  "id": "T5Boss_5",
+  "name": "舞台巡演车",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 201, "count": 4, "mult": 1.0, "spawn": "flag", "increase": 2},  // 舞王冰车僵尸
+	{ "zombie": 207, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 舞王指挥官
+	{ "zombie": 222, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极舞台巡演车
+  ]
+}
+{
+  "id": "T5Boss_6",
+  "name": "Z教授",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 302, "count": 2, "mult": 0.25, "spawn": "flag", "increase": 1},  // 樱桃机枪硕士僵尸
+	{ "zombie": 223, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极Z教授
+  ]
+}
+{
+  "id": "T5Boss_7",
+  "name": "玩偶匣皇后",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 209, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 2},  // 小丑跳跳王
+	{ "zombie": 224, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极玩偶匣皇后
+  ]
+}
+{
+  "id": "T5Boss_8",
+  "name": "雪原女皇",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 84, "count": 5, "mult": 1.0, "spawn": "flag", "increase": 5},  // 雪原僵尸
+	{ "zombie": 49, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 雪枪僵尸
+	{ "zombie": 50, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 雪盾僵尸
+	{ "zombie": 51, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 3},  // 雪叉僵尸
+	{ "zombie": 57, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 0},  // 雪兽王
+	{ "zombie": 227, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 寒冰雪爪僵尸
+	{ "zombie": 262, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 冰封三叉戟僵尸
+	{ "zombie": 228, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极雪原女皇
+  ]
+}
+{
+  "id": "T5Boss_9",
+  "name": "黑橄榄大帅",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 225, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 2},  // 机枪黑橄榄僵尸
+	{ "zombie": 306, "count": 1, "mult": 1.0, "spawn": "flag", "increase": 0},  // 黑橄榄机枪副将
+	{ "zombie": 229, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极黑橄榄大帅
+  ]
+}
+{
+  "id": "T5Boss_10",
+  "name": "小鬼国王",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 37, "count": 20, "mult": 1.0, "spawn": "flag", "increase": 0},  // 小鬼僵尸
+	{ "zombie": 231, "count": 1, "mult": 1.0, "spawn": "end",},  // <BOSS>黑橄榄大帅
+  ]
+}
+{
+  "id": "T5Boss_11",
+  "name": "阿尔法小队",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 246, "count": 2, "mult": 0.5, "spawn": "flag", "increase": 0},  // 阿尔法狙击手
+	{ "zombie": 226, "count": 3, "mult": 1.0, "spawn": "flag", "increase": 0},  // 见习阿尔法小队
+	{ "zombie": 243, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极阿尔法小队
+  ]
+}
+{
+  "id": "T5Boss_12",
+  "name": "万年不化骨",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 332, "count": 2, "mult": 0.5, "spawn": "flag", "increase": 1},  // 万年尸皇
+	{ "zombie": 244, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极万年不化骨
+  ]
+}
+{
+  "id": "T5Boss_13",
+  "name": "【空军】古鲸骑士",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 337, "count": 2, "mult": 1.0, "spawn": "flag", "increase": 1},  // 黑橄榄武装战象
+	{ "zombie": 249, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极古鲸骑士
+  ]
+}
+{
+  "id": "T5Boss_14",
+  "name": "僵尸火红莲",
+  "tier": 5,
+  "zombies": [
+    { "zombie": 129, "count": 2, "mult": 3.0, "spawn": "flag", "increase": 1},  // 阳光帝果僵尸
+	{ "zombie": 130, "count": 5, "mult": 10, "spawn": "flag", "increase": 2},  // 机枪射手僵尸
+	{ "zombie": 259, "count": 1, "mult": 1.0, "spawn": "end",},  // 究极僵尸火红莲
+  ]
+}

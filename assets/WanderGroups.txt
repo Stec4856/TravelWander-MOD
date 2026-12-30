@@ -1,0 +1,1094 @@
+# 字段：zombie=僵尸ID  budgetCost=预算消耗  rollThreshold=权重  minWave=最小刷新波次(默认1)  flagSpawn=旗帜波额外刷新量(默认0) mult=血量倍率（默认1.0）
+//T1
+
+{
+  "id": "classic_1",
+  "name": "经典-快攻小队",
+  "tier": 1,
+  "zombies": [
+	{"zombie": 3, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 撑杆僵尸
+	{"zombie": 5, "budgetCost": 2, "rollThreshold": 3000.0, "minWave": 1, "flagSpawn": 0},  // 读报僵尸
+	{"zombie": 37, "budgetCost": 2, "rollThreshold": 3000.0, "minWave": 1, "flagSpawn": 0},  // 小鬼僵尸
+	{"zombie": 100, "budgetCost": 3, "rollThreshold": 1500.0, "minWave": 3, "flagSpawn": 0},  // 豌豆射手僵尸
+  ]
+}
+{
+  "id": "classic_2",
+  "name": "经典-障碍反制",
+  "tier": 1,
+  "zombies": [
+	{"zombie": 3, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 撑杆僵尸
+    {"zombie": 33, "budgetCost": 8, "rollThreshold": 1200, "minWave": 5, "flagSpawn": 0},  // 扶梯僵尸
+  ]
+}
+{
+  "id": "classic_3",
+  "name": "经典-橄榄球",
+  "tier": 1,
+  "zombies": [
+	{"zombie": 37, "budgetCost": 2, "rollThreshold": 3000.0, "minWave": 1, "flagSpawn": 0},  // 小鬼僵尸
+    {"zombie": 9, "budgetCost": 8, "rollThreshold": 500.0, "minWave": 6, "flagSpawn": 0},  // 橄榄球僵尸
+  ]
+}
+{
+  "id": "classic_4",
+  "name": "经典-二类防具",
+  "tier": 1,
+  "zombies": [
+    {"zombie": 5, "budgetCost": 2, "rollThreshold": 3000.0, "minWave": 1, "flagSpawn": 0},  // 读报僵尸
+	{"zombie": 8, "budgetCost": 3, "rollThreshold": 1000.0, "minWave": 5, "flagSpawn": 0},  // 铁门僵尸
+  ]
+}
+{
+  "id": "classic_5",
+  "name": "经典-钢铁小队",
+  "tier": 1,
+  "zombies": [
+    {"zombie": 8, "budgetCost": 3, "rollThreshold": 1000.0, "minWave": 3, "flagSpawn": 0},  // 铁门僵尸
+	{"zombie": 4, "budgetCost": 4, "rollThreshold": 1000.0, "minWave": 5, "flagSpawn": 0}  // 铁桶僵尸
+  ]
+}
+{
+  "id": "classic_6",
+  "name": "经典-植物僵尸",
+  "tier": 1,
+  "zombies": [
+    {"zombie": 100, "budgetCost": 3, "rollThreshold": 1500.0, "minWave": 1, "flagSpawn": 0},  // 豌豆射手僵尸
+	{"zombie": 103, "budgetCost": 5, "rollThreshold": 1000.0, "minWave": 5, "flagSpawn": 0},  // 坚果僵尸
+  ]
+}
+{
+  "id": "classic_7",
+  "name": "经典-舞王撑杆",
+  "tier": 1,
+  "zombies": [
+	{"zombie": 7, "budgetCost": 2, "rollThreshold": 2000.0, "minWave": 1, "flagSpawn": 0},  // 伴舞撑杆僵尸
+	{"zombie": 6, "budgetCost": 12, "rollThreshold": 500.0, "minWave": 8, "flagSpawn": 0},  // 舞王撑杆僵尸
+  ]
+}
+//T2
+{
+  "id": "air_20",
+  "name": "空军-空中突袭",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 25, "budgetCost": 2, "rollThreshold": 2000.0, "minWave": 1, "flagSpawn": 0},  // 气球僵尸
+	{"zombie": 45, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 1},  // 蹦极僵尸
+	{"zombie": 206, "budgetCost": 4, "rollThreshold": 500.0, "minWave": 12, "flagSpawn": 2},  // 迷你基洛夫
+  ]
+}
+{
+  "id": "air_21",
+  "name": "空军-钢铁植物",
+  "tier": 2,
+  "zombies": [
+	{"zombie": 25, "budgetCost": 2, "rollThreshold": 2000.0, "minWave": 1, "flagSpawn": 0},  // 气球僵尸
+    {"zombie": 29, "budgetCost": 12, "rollThreshold": 500.0, "minWave": 16, "flagSpawn": 0},  // 铁桶坚果气球僵尸
+	{"zombie": 119, "budgetCost": 12, "rollThreshold": 500.0, "minWave": 16, "flagSpawn": 0},  // 铁桶豌豆气球僵尸
+  ]
+}
+{
+  "id": "air_22",
+  "name": "空军-重型空军",
+  "tier": 2,
+  "zombies": [
+	{"zombie": 25, "budgetCost": 2, "rollThreshold": 2000.0, "minWave": 1, "flagSpawn": 0},  // 气球僵尸
+    {"zombie": 26, "budgetCost": 8, "rollThreshold": 1000.0, "minWave": 12, "flagSpawn": 1},  // 飞艇僵尸
+  ]
+}
+{
+  "id": "spec_20",
+  "name": "特殊-地道突破",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 28, "budgetCost": 6, "rollThreshold": 500.0, "minWave": 8, "flagSpawn": 2},  // 矿工僵尸
+  ]
+}
+{
+  "id": "spec_21",
+  "name": "特殊-海洋馆收容失效",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 59, "budgetCost": 2, "rollThreshold": 2500.0, "minWave": 5, "flagSpawn": 0},  // 海豚读报僵尸
+	{"zombie": 61, "budgetCost": 6, "rollThreshold": 1200.0, "minWave": 12, "flagSpawn": 0},  // 海豚橄榄球僵尸
+  ]
+}
+{
+  "id": "spec_22",
+  "name": "特殊-来自深渊",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 20, "budgetCost": 6, "rollThreshold": 2500.0, "minWave": 1, "flagSpawn": 0},  // 三叉戟僵尸
+	{"zombie": 202, "budgetCost": 18, "rollThreshold": 500.0, "minWave": 15, "flagSpawn": 0},  // 超级三叉戟僵尸
+  ]
+}
+{
+  "id": "spec_23",
+  "name": "特殊-套娃",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 22, "budgetCost": 12, "rollThreshold": 500.0, "minWave": 5, "flagSpawn": 2},  // 黄金套娃僵尸
+	{"zombie": 22, "budgetCost": 12, "rollThreshold": 0.0, "minWave": 15, "flagSpawn": 3},  // 黄金套娃僵尸
+	{"zombie": 23, "budgetCost": 6, "rollThreshold": 2500.0, "minWave": 1, "flagSpawn": 0},  // 白银套娃僵尸
+  ]
+}
+{
+  "id": "common_20",
+  "name": "通用-跳跳舞会",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 32, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 跳跳僵尸
+	{"zombie": 34, "budgetCost": 9, "rollThreshold": 1000.0, "minWave": 15, "flagSpawn": 0},  // 瓜跳僵尸
+	{"zombie": 33, "budgetCost": 3, "rollThreshold": 1500.0, "minWave": 8, "flagSpawn": 0},  // 扶梯僵尸
+	{"zombie": 72, "budgetCost": 6, "rollThreshold": 600.0, "minWave": 20, "flagSpawn": 0},  // 咒梯僵尸
+  ]
+}
+
+{
+  "id": "common_21",
+  "name": "通用-金属盛宴",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 4, "budgetCost": 4, "rollThreshold": 1500.0, "minWave": 3, "flagSpawn": 0},  // 铁桶僵尸
+	{"zombie": 87, "budgetCost": 6, "rollThreshold": 1000.0, "minWave": 8, "flagSpawn": 0},  // 复合路障僵尸
+	{"zombie": 8, "budgetCost": 3, "rollThreshold": 1500.0, "minWave": 3, "flagSpawn": 0},  // 铁门僵尸
+	{"zombie": 106, "budgetCost": 8, "rollThreshold": 650.0, "minWave": 12, "flagSpawn": 0},  // 铁桶坚果僵尸
+	{"zombie": 108, "budgetCost": 8, "rollThreshold": 650.0, "minWave": 12, "flagSpawn": 0},  // 铁桶豌豆僵尸
+  ]
+}
+{
+  "id": "common_22",
+  "name": "通用-橄榄球队",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 9, "budgetCost": 6, "rollThreshold": 1200.0, "minWave": 8, "flagSpawn": 0},  // 橄榄球僵尸
+	{"zombie": 79, "budgetCost": 8, "rollThreshold": 800.0, "minWave": 12, "flagSpawn": 0},  // 黄色橄榄球僵尸
+	{"zombie": 109, "budgetCost": 18, "rollThreshold": 300.0, "minWave": 20, "flagSpawn": 1},  // 橄榄高坚果僵尸
+  ]
+}
+{
+  "id": "common_23",
+  "name": "通用-中坚僵尸",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 4, "budgetCost": 4, "rollThreshold": 1500.0, "minWave": 3, "flagSpawn": 0},  // 铁桶僵尸
+	{"zombie": 9, "budgetCost": 6, "rollThreshold": 1200.0, "minWave": 8, "flagSpawn": 0},  // 橄榄球僵尸
+	{"zombie": 8, "budgetCost": 3, "rollThreshold": 1500.0, "minWave": 3, "flagSpawn": 0},  // 铁门僵尸
+	{"zombie": 33, "budgetCost": 4, "rollThreshold": 1500.0, "minWave": 8, "flagSpawn": 0},  // 扶梯僵尸
+  ]
+}
+{
+  "id": "common_24",
+  "name": "通用-压制战术",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 3, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 1, "flagSpawn": 0},  // 撑杆僵尸
+	{"zombie": 4, "budgetCost": 4, "rollThreshold": 1500.0, "minWave": 1, "flagSpawn": 0},  // 铁桶僵尸
+    {"zombie": 100, "budgetCost": 3, "rollThreshold": 3500.0, "minWave": 1, "flagSpawn": 0},  // 豌豆射手僵尸
+    {"zombie": 32, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 跳跳僵尸
+	{"zombie": 33, "budgetCost": 4, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 扶梯僵尸
+	{"zombie": 24, "budgetCost": 3, "rollThreshold": 800.0, "minWave": 3, "flagSpawn": 0},  // 玩偶匣僵尸
+  ]
+}
+{
+  "id": "common_25",
+  "name": "通用-巨型麻烦",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 37, "budgetCost": 2, "rollThreshold": 3000.0, "minWave": 1, "flagSpawn": 0},  // 小鬼僵尸
+	{"zombie": 35, "budgetCost": 8, "rollThreshold": 800.0, "minWave": 10, "flagSpawn": 1},  // 巨人僵尸
+	{"zombie": 36, "budgetCost": 12, "rollThreshold": 350.0, "minWave": 20, "flagSpawn": 0},  // 红眼巨人僵尸
+	{"zombie": 122, "budgetCost": 12, "rollThreshold": 350.0, "minWave": 20, "flagSpawn": 0},  // 蓝眼巨人僵尸
+	{"zombie": 123, "budgetCost": 12, "rollThreshold": 350.0, "minWave": 20, "flagSpawn": 0},  // 绿眼巨人僵尸
+	{"zombie": 124, "budgetCost": 12, "rollThreshold": 350.0, "minWave": 20, "flagSpawn": 0},  // 黄眼巨人僵尸
+  ]
+}
+{
+  "id": "common_26",
+  "name": "通用-跳高比赛",
+  "tier": 2,
+  "zombies": [
+	{"zombie": 3, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 撑杆僵尸
+    {"zombie": 77, "budgetCost": 7, "rollThreshold": 500.0, "minWave": 7 "flagSpawn": 0},  // 冠军撑杆僵尸
+	{"zombie": 136, "budgetCost": 8, "rollThreshold": 500.0, "minWave": 15, "flagSpawn": 0},  // 铁桶撑杆僵尸
+  ]
+}
+{
+  "id": "common_27",
+  "name": "通用-巡回演出",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 6, "budgetCost": 8, "rollThreshold": 1500.0, "minWave": 8, "flagSpawn": 0},  // 舞王撑杆僵尸
+	{"zombie": 10, "budgetCost": 16, "rollThreshold": 500.0, "minWave": 15, "flagSpawn": 0},  // 舞王僵尸
+  ]
+}
+{
+  "id": "common_28",
+  "name": "通用-植物僵尸",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 128, "budgetCost": 6, "rollThreshold": 1000.0, "minWave": 1, "flagSpawn": 0},  // 阳光坚果僵尸
+	{"zombie": 103, "budgetCost": 5, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 坚果僵尸
+	{"zombie": 106, "budgetCost": 8, "rollThreshold": 650.0, "minWave": 12, "flagSpawn": 0},  // 铁桶坚果僵尸
+	{"zombie": 108, "budgetCost": 8, "rollThreshold": 650.0, "minWave": 12, "flagSpawn": 0},  // 铁桶豌豆僵尸
+	{"zombie": 115, "budgetCost": 3, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 窝瓜僵尸
+	{"zombie": 120, "budgetCost": 5, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 0},  // 毁灭菇僵尸
+  ]
+}
+{
+  "id": "common_29",
+  "name": "通用-豌豆弹幕",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 100, "budgetCost": 3, "rollThreshold": 3500.0, "minWave": 1, "flagSpawn": 0},  // 豌豆射手僵尸
+	{"zombie": 130, "budgetCost": 8, "rollThreshold": 1000.0, "minWave": 10, "flagSpawn": 3},  // 机枪射手僵尸
+	{"zombie": 101, "budgetCost": 5, "rollThreshold": 2500.0, "minWave": 3, "flagSpawn": 0},  // 樱桃射手僵尸
+	{"zombie": 108, "budgetCost": 8, "rollThreshold": 650.0, "minWave": 12, "flagSpawn": 0},  // 铁桶豌豆僵尸
+  ]
+}
+{
+  "id": "common_210",
+  "name": "通用-读书会",
+  "tier": 2,
+  "zombies": [
+    {"zombie": 5, "budgetCost": 2, "rollThreshold": 3500.0, "minWave": 1, "flagSpawn": 0},  // 读报僵尸
+	{"zombie": 15, "budgetCost": 10, "rollThreshold": 1000.0, "minWave": 10, "flagSpawn": 0},  // 学者僵尸
+	{"zombie": 104, "budgetCost": 20, "rollThreshold": 1000.0, "minWave": 10, "flagSpawn": 0},  // 樱桃读报僵尸
+	{"zombie": 81, "budgetCost": 18, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 0},  // 撑杆教练僵尸
+	{"zombie": 82, "budgetCost": 18, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 0},  // 铁桶读报僵尸
+  ]
+}
+{
+  "id": "common_211",
+  "name": "通用-装甲冲击",
+  "tier": 2,
+  "zombies": [
+	{"zombie": 8, "budgetCost": 6, "rollThreshold": 600.0, "minWave": 8, "flagSpawn": 0},  // 铁门僵尸
+	{"zombie": 16, "budgetCost": 8, "rollThreshold": 600.0, "minWave": 15, "flagSpawn": 0},  // 雪橇车僵尸
+  ]
+}
+{
+  "id": "water_20",
+  "name": "水下-泳池狂欢",
+  "maps": ["pool"],
+  "tier": 2,
+  "zombies": [
+    {"zombie": 11, "budgetCost": 1, "rollThreshold": 5000.0, "minWave": 1, "flagSpawn": 0},  // 鸭子救生圈僵尸
+	{"zombie": 12, "budgetCost": 2, "rollThreshold": 3500.0, "minWave": 1, "flagSpawn": 0},  // 鸭子救生圈路障僵尸
+	{"zombie": 13, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 1, "flagSpawn": 0},  // 鸭子救生圈铁桶僵尸
+  ]
+}
+{
+  "id": "water_21",
+  "name": "水下-海豚突击",
+  "maps": ["pool"],
+  "tier": 2,
+  "zombies": [
+    {"zombie": 19, "budgetCost": 3, "rollThreshold": 1500.0, "minWave": 3, "flagSpawn": 0},  // 海豚骑士
+	{"zombie": 27, "budgetCost": 5, "rollThreshold": 500.0, "minWave": 12, "flagSpawn": 0},  // 白鲸骑士
+  ]
+}
+{
+  "id": "water_22",
+  "name": "水下-潜水僵尸",
+  "maps": ["pool"],
+  "tier": 2,
+  "zombies": [
+    {"zombie": 17, "budgetCost": 3, "rollThreshold": 1000.0, "minWave": 5, "flagSpawn": 0},  // 潜水僵尸
+  ]
+}
+{
+  "id": "water_23",
+  "name": "水下-机械快艇",
+  "maps": ["pool"],
+  "tier": 2,
+  "zombies": [
+	{"zombie": 14, "budgetCost": 8, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 机械海豚僵尸
+    {"zombie": 71, "budgetCost": 12, "rollThreshold": 1000.0, "minWave": 8, "flagSpawn": 0},  // 机械鸡小鬼快艇
+  ]
+}
+//T3
+{
+  "id": "air_30",
+  "name": "空军-空中突袭",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 25, "budgetCost": 2, "rollThreshold": 2000.0, "minWave": 1, "flagSpawn": 0},  // 气球僵尸
+	{"zombie": 45, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 1},  // 蹦极僵尸
+	{"zombie": 45, "budgetCost": 0, "rollThreshold": 0.0, "minWave": 20, "flagSpawn": 3},  // 蹦极僵尸
+	{"zombie": 206, "budgetCost": 0, "rollThreshold": 0.0, "minWave": 20, "flagSpawn": 5},  // 迷你基洛夫
+	{"zombie": 206, "budgetCost": 4, "rollThreshold": 1500.0, "minWave": 2, "flagSpawn": 0},  // 迷你基洛夫
+  ]
+}
+{
+  "id": "air_31",
+  "name": "空军-钢铁植物",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 29, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 8, "flagSpawn": 0},  // 铁桶坚果气球僵尸
+	{"zombie": 119, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 8, "flagSpawn": 0},  // 铁桶豌豆气球僵尸
+  ]
+}
+{
+  "id": "air_32",
+  "name": "空军-重型空军",
+  "tier": 3,
+  "zombies": [
+	{"zombie": 206, "budgetCost": 4, "rollThreshold": 1500.0, "minWave": 1, "flagSpawn": 0},  // 迷你基洛夫
+    {"zombie": 26, "budgetCost": 8, "rollThreshold": 1000.0, "minWave": 3, "flagSpawn": 2},  // 飞艇僵尸
+	{"zombie": 327, "budgetCost": 16, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 0},  // 基洛夫轰炸飞艇
+  ]
+}
+{
+  "id": "spec_30",
+  "name": "特殊-地道突破",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 28, "budgetCost": 4, "rollThreshold": 1500.0, "minWave": 8, "flagSpawn": 2},  // 矿工僵尸
+  ]
+}
+{
+  "id": "spec_31",
+  "name": "特殊-海洋馆收容失效",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 59, "budgetCost": 3, "rollThreshold": 2500.0, "minWave": 3, "flagSpawn": 0},  // 海豚读报僵尸
+	{"zombie": 61, "budgetCost": 6, "rollThreshold": 1800.0, "minWave": 10, "flagSpawn": 0},  // 海豚橄榄球僵尸
+	{"zombie": 134, "budgetCost": 12, "rollThreshold": 1000.0, "minWave": 15, "flagSpawn": 0},  // 海豚橄榄高坚果僵尸
+	{"zombie": 400, "budgetCost": 20, "rollThreshold": 500.0, "minWave": 25, "flagSpawn": 0},  // 海豚巨人僵尸
+  ]
+}
+{
+  "id": "spec_32",
+  "name": "特殊-更多套娃",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 21, "budgetCost": 18, "rollThreshold": 500.0, "minWave": 15, "flagSpawn": 2},  // 钻石套娃僵尸
+	{"zombie": 21, "budgetCost": 18, "rollThreshold": 0.0, "minWave": 30, "flagSpawn": 3},  // 钻石套娃僵尸
+	{"zombie": 22, "budgetCost": 12, "rollThreshold": 2500.0, "minWave": 1, "flagSpawn": 0},  // 黄金套娃僵尸
+  ]
+}
+{
+  "id": "spec_33",
+  "name": "水下-来自深渊",
+  "tier": 3,
+  "maps": ["pool"],
+  "zombies": [
+    {"zombie": 20, "budgetCost": 6, "rollThreshold": 3500.0, "minWave": 1, "flagSpawn": 0},  // 三叉戟僵尸
+	{"zombie": 202, "budgetCost": 15, "rollThreshold": 1500.0, "minWave": 15, "flagSpawn": 0},  // 超级三叉戟僵尸
+	{"zombie": 76, "budgetCost": 24, "rollThreshold": 500.0, "minWave": 15, "flagSpawn": 0},  // 三叉戟巨人僵尸
+	{"zombie": 216, "budgetCost": 15, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 0},  // 三叉戟冲车
+  ]
+}
+{
+  "id": "water_31",
+  "name": "水下-海豚突击",
+  "maps": ["pool"],
+  "tier": 3,
+  "zombies": [
+    {"zombie": 19, "budgetCost": 3, "rollThreshold": 1500.0, "minWave": 1, "flagSpawn": 0},  // 海豚骑士
+	{"zombie": 27, "budgetCost": 5, "rollThreshold": 1500.0, "minWave": 12, "flagSpawn": 0},  // 白鲸骑士
+	{"zombie": 113, "budgetCost": 10, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 0},  // 豌豆红鲸骑士
+  ]
+}
+{
+  "id": "water_32",
+  "name": "水下-潜水僵尸",
+  "maps": ["pool"],
+  "tier": 3,
+  "zombies": [
+    {"zombie": 17, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 潜水僵尸
+	{"zombie": 71, "budgetCost": 12, "rollThreshold": 1000.0, "minWave": 8, "flagSpawn": 0},  // 机械鸡小鬼快艇
+  ]
+}
+{
+  "id": "water_33",
+  "name": "水下-机械快艇",
+  "maps": ["pool"],
+  "tier": 3,
+  "zombies": [
+	{"zombie": 14, "budgetCost": 8, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 机械海豚僵尸
+    {"zombie": 71, "budgetCost": 12, "rollThreshold": 1000.0, "minWave": 8, "flagSpawn": 0},  // 机械鸡小鬼快艇
+	{"zombie": 200, "budgetCost": 18, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 0, "mult":0.5},  // 超级机械海豚僵尸
+  ]
+}
+{
+  "id": "common_30",
+  "name": "通用-跳跳舞会",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 32, "budgetCost": 3, "rollThreshold": 3000.0, "minWave": 5, "flagSpawn": 0},  // 跳跳僵尸
+	{"zombie": 34, "budgetCost": 9, "rollThreshold": 2000.0, "minWave": 10, "flagSpawn": 0},  // 瓜跳僵尸
+	{"zombie": 209, "budgetCost": 20, "rollThreshold": 500.0, "minWave": 30, "flagSpawn": 1 , "mult":0.5},  // 小丑跳跳王
+	{"zombie": 33, "budgetCost": 3, "rollThreshold": 2500.0, "minWave": 8, "flagSpawn": 0},  // 扶梯僵尸
+	{"zombie": 72, "budgetCost": 6, "rollThreshold": 1200.0, "minWave": 12, "flagSpawn": 0},  // 咒梯僵尸
+	
+  ]
+}
+{
+  "id": "common_31",
+  "name": "通用-金属盛宴",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 4, "budgetCost": 4, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 铁桶僵尸
+	{"zombie": 87, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 8, "flagSpawn": 0},  // 复合路障僵尸
+	{"zombie": 8, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 铁门僵尸
+	{"zombie": 106, "budgetCost": 8, "rollThreshold": 1200.0, "minWave": 12, "flagSpawn": 0},  // 铁桶坚果僵尸
+	{"zombie": 108, "budgetCost": 8, "rollThreshold": 1200.0, "minWave": 12, "flagSpawn": 0},  // 铁桶豌豆僵尸
+	{"zombie": 136, "budgetCost": 10, "rollThreshold": 650.0, "minWave": 25, "flagSpawn": 0},  // 铁桶撑杆僵尸
+	{"zombie": 108, "budgetCost": 8, "rollThreshold": 650.0, "minWave": 25, "flagSpawn": 0},  // 铁桶豌豆僵尸
+	{"zombie": 82, "budgetCost": 18, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 0},  // 铁桶读报僵尸
+  ]
+}
+{
+  "id": "common_32",
+  "name": "通用-橄榄球队",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 9, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 6, "flagSpawn": 0},  // 橄榄球僵尸
+	{"zombie": 109, "budgetCost": 10, "rollThreshold": 1200.0, "minWave": 12, "flagSpawn": 1},  // 橄榄高坚果僵尸
+	{"zombie": 204, "budgetCost": 25, "rollThreshold": 1200.0, "minWave": 24, "flagSpawn": 1},  // 黑橄榄高坚果僵尸
+  ]
+}
+{
+  "id": "common_33",
+  "name": "通用-中坚僵尸",
+  "tier": 3,
+  "zombies": [
+	{"zombie": 33, "budgetCost": 4, "rollThreshold": 2500.0, "minWave": 8, "flagSpawn": 0},  // 扶梯僵尸
+	{"zombie": 72, "budgetCost": 6, "rollThreshold": 1200.0, "minWave": 12, "flagSpawn": 0},  // 咒梯僵尸
+	{"zombie": 35, "budgetCost": 8, "rollThreshold": 800.0, "minWave": 10, "flagSpawn": 1},  // 巨人僵尸
+	{"zombie": 52, "budgetCost": 10, "rollThreshold": 1000.0, "minWave": 12, "flagSpawn": 0},  // 超时空豌豆射手僵尸
+	{"zombie": 87, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 8, "flagSpawn": 0},  // 复合路障僵尸
+	{"zombie": 9, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 6, "flagSpawn": 0},  // 橄榄球僵尸
+	{"zombie": 4, "budgetCost": 4, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 铁桶僵尸
+  ]
+}
+{
+  "id": "common_34",
+  "name": "通用-压制战术",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 3, "budgetCost": 3, "rollThreshold": 3000.0, "minWave": 1, "flagSpawn": 0},  // 撑杆僵尸
+	{"zombie": 4, "budgetCost": 4, "rollThreshold": 2200.0, "minWave": 1, "flagSpawn": 0},  // 铁桶僵尸
+    {"zombie": 100, "budgetCost": 3, "rollThreshold": 3500.0, "minWave": 1, "flagSpawn": 0},  // 豌豆射手僵尸
+    {"zombie": 32, "budgetCost": 3, "rollThreshold": 2200.0, "minWave": 3, "flagSpawn": 0},  // 跳跳僵尸
+	{"zombie": 33, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 扶梯僵尸
+	{"zombie": 24, "budgetCost": 3, "rollThreshold": 1200.0, "minWave": 3, "flagSpawn": 0},  // 玩偶匣僵尸
+	{"zombie": 40, "budgetCost": 6, "rollThreshold": 800.0, "minWave": 8, "flagSpawn": 0},  // 机械保龄球僵尸
+	{"zombie": 45, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 蹦极僵尸
+	{"zombie": 52, "budgetCost": 10, "rollThreshold": 1000.0, "minWave": 12, "flagSpawn": 0},  // 超时空豌豆射手僵尸
+  ]
+}
+{
+  "id": "common_35",
+  "name": "通用-巨型麻烦",
+  "tier": 3,
+  "zombies": [
+	{"zombie": 35, "budgetCost": 8, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 1},  // 巨人僵尸
+	{"zombie": 36, "budgetCost": 12, "rollThreshold": 800.0, "minWave": 15, "flagSpawn": 0},  // 红眼巨人僵尸
+	{"zombie": 122, "budgetCost": 12, "rollThreshold": 800.0, "minWave": 15, "flagSpawn": 0},  // 蓝眼巨人僵尸
+	{"zombie": 123, "budgetCost": 12, "rollThreshold": 800.0, "minWave": 15, "flagSpawn": 0},  // 绿眼巨人僵尸
+	{"zombie": 124, "budgetCost": 12, "rollThreshold": 800.0, "minWave": 15, "flagSpawn": 0},  // 黄眼巨人僵尸
+  ]
+}
+{
+  "id": "common_36",
+  "name": "通用-跳高比赛",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 77, "budgetCost": 6, "rollThreshold": 2500.0, "minWave": 6 "flagSpawn": 0},  // 冠军撑杆僵尸
+	{"zombie": 80, "budgetCost": 6, "rollThreshold": 2500.0, "minWave": 6, "flagSpawn": 0},  // 超时空撑杆僵尸
+	{"zombie": 81, "budgetCost": 6, "rollThreshold": 800.0, "minWave": 10, "flagSpawn": 2},  // 撑杆教练僵尸
+	{"zombie": 81, "budgetCost": 8, "rollThreshold": 1500.0, "minWave": 15, "flagSpawn": 0},  // 撑杆教练僵尸
+	{"zombie": 136, "budgetCost": 8, "rollThreshold": 1500.0, "minWave": 15, "flagSpawn": 0},  // 铁桶撑杆僵尸
+	{"zombie": 91, "budgetCost": 10, "rollThreshold": 500.0, "minWave": 15, "flagSpawn": 0},  // 橄榄撑杆僵尸
+  ]
+}
+{
+  "id": "common_37",
+  "name": "通用-巡回演出",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 6, "budgetCost": 8, "rollThreshold": 2500.0, "minWave": 5, "flagSpawn": 0},  // 舞王撑杆僵尸
+	{"zombie": 10, "budgetCost": 16, "rollThreshold": 1500.0, "minWave": 15, "flagSpawn": 0},  // 舞王僵尸
+	{"zombie": 201, "budgetCost": 24, "rollThreshold": 600.0, "minWave": 30, "flagSpawn": 0, "mult":0.5},  // 舞王冰车僵尸
+	{"zombie": 207, "budgetCost": 24, "rollThreshold": 600.0, "minWave": 30, "flagSpawn": 0, "mult":0.5},  // 舞王指挥官
+  ]
+}
+{
+  "id": "common_38",
+  "name": "通用-融合植物僵尸",
+  "tier": 3,
+  "zombies": [
+	{"zombie": 106, "budgetCost": 8, "rollThreshold": 1650.0, "minWave": 6, "flagSpawn": 0},  // 铁桶坚果僵尸
+	{"zombie": 108, "budgetCost": 8, "rollThreshold": 1650.0, "minWave": 6, "flagSpawn": 0},  // 铁桶豌豆僵尸
+	{"zombie": 111, "budgetCost": 8, "rollThreshold": 1650.0, "minWave": 6, "flagSpawn": 0},  // 寒冰高坚果僵尸
+	{"zombie": 126, "budgetCost": 8, "rollThreshold": 1650.0, "minWave": 6, "flagSpawn": 0},  // 火焰高坚果僵尸
+	{"zombie": 129, "budgetCost": 16, "rollThreshold": 1000.0, "minWave": 12, "flagSpawn": 0},  // 阳光帝果僵尸
+	{"zombie": 133, "budgetCost": 16, "rollThreshold": 1000.0, "minWave": 12, "flagSpawn": 0},  // 猫瓜僵尸
+	{"zombie": 127, "budgetCost": 20, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 0},  // 黑曜石高坚果僵尸
+	{"zombie": 135, "budgetCost": 20, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 0},  // 樱桃战神僵尸
+  ]
+}
+{
+  "id": "common_39",
+  "name": "通用-豌豆弹幕",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 100, "budgetCost": 3, "rollThreshold": 3500.0, "minWave": 1, "flagSpawn": 0},  // 豌豆射手僵尸
+	{"zombie": 130, "budgetCost": 8, "rollThreshold": 2000.0, "minWave": 10, "flagSpawn": 5},  // 机枪射手僵尸
+	{"zombie": 101, "budgetCost": 5, "rollThreshold": 3000.0, "minWave": 3, "flagSpawn": 0},  // 樱桃射手僵尸
+	{"zombie": 108, "budgetCost": 8, "rollThreshold": 1650.0, "minWave": 12, "flagSpawn": 0},  // 铁桶豌豆僵尸
+	{"zombie": 102, "budgetCost": 16, "rollThreshold": 1200.0, "minWave": 25, "flagSpawn": 1},  // 超级樱桃射手僵尸
+	{"zombie": 104, "budgetCost": 20, "rollThreshold": 2500.0, "minWave": 10, "flagSpawn": 0},  // 樱桃读报僵尸
+	{"zombie": 52, "budgetCost": 10, "rollThreshold": 1000.0, "minWave": 12, "flagSpawn": 0},  // 超时空豌豆射手僵尸
+
+  ]
+}
+{
+  "id": "common_310",
+  "name": "通用-读书会",
+  "tier": 3,
+  "zombies": [
+    {"zombie": 5, "budgetCost": 2, "rollThreshold": 3500.0, "minWave": 1, "flagSpawn": 0},  // 读报僵尸
+	{"zombie": 15, "budgetCost": 10, "rollThreshold": 2500.0, "minWave": 10, "flagSpawn": 0},  // 学者僵尸
+	{"zombie": 104, "budgetCost": 20, "rollThreshold": 2500.0, "minWave": 10, "flagSpawn": 0},  // 樱桃读报僵尸
+	{"zombie": 81, "budgetCost": 18, "rollThreshold": 1600.0, "minWave": 20, "flagSpawn": 0},  // 撑杆教练僵尸
+	{"zombie": 82, "budgetCost": 18, "rollThreshold": 1600.0, "minWave": 20, "flagSpawn": 0},  // 铁桶读报僵尸
+	{"zombie": 203, "budgetCost": 24, "rollThreshold": 800.0, "minWave": 30, "flagSpawn": 1 ,"mult":0.2},  // 樱桃机枪读报僵尸
+	{"zombie": 242, "budgetCost": 30, "rollThreshold": 500.0, "minWave": 30, "flagSpawn": 0},  // 毁灭机枪读报僵尸
+  ]
+}
+{
+  "id": "common_311",
+  "name": "通用-装甲冲击",
+  "tier": 3,
+  "zombies": [
+	{"zombie": 40, "budgetCost": 6, "rollThreshold": 800.0, "minWave": 10, "flagSpawn": 0},  // 机械保龄球僵尸
+    {"zombie": 16, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 8, "flagSpawn": 0},  // 雪橇车僵尸
+	{"zombie": 8, "budgetCost": 6, "rollThreshold": 1600.0, "minWave": 8, "flagSpawn": 0},  // 铁门僵尸
+	{"zombie": 16, "budgetCost": 8, "rollThreshold": 1600.0, "minWave": 15, "flagSpawn": 0},  // 雪橇车僵尸
+	{"zombie": 201, "budgetCost": 24, "rollThreshold": 600.0, "minWave": 30, "flagSpawn": 0, "mult":0.5},  // 舞王冰车僵尸
+	{"zombie": 112, "budgetCost": 15, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 0},  // 爆破投篮车僵尸
+	{"zombie": 216, "budgetCost": 15, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 0},  // 三叉戟冲车
+  ]
+}
+{
+  "id": "common_312",
+  "name": "通用-正面突入",
+  "tier": 3,
+  "zombies": [
+	{"zombie": 33, "budgetCost": 3, "rollThreshold": 2500.0, "minWave": 8, "flagSpawn": 0},  // 扶梯僵尸
+	{"zombie": 72, "budgetCost": 6, "rollThreshold": 1200.0, "minWave": 12, "flagSpawn": 0},  // 咒梯僵尸
+	{"zombie": 77, "budgetCost": 7, "rollThreshold": 1500.0, "minWave": 7 "flagSpawn": 0},  // 冠军撑杆僵尸
+	{"zombie": 80, "budgetCost": 9, "rollThreshold": 1200.0, "minWave": 7 "flagSpawn": 1},  // 超时空撑杆僵尸
+	{"zombie": 30, "budgetCost": 4, "rollThreshold": 2500.0, "minWave": 5, "flagSpawn": 1},  // 小丑王僵尸
+  ]
+}
+{
+  "id": "common_314",
+  "name": "通用-机枪橄榄",
+  "tier": 3,
+  "zombies": [
+	{"zombie": 118, "budgetCost": 10, "rollThreshold": 500.0, "minWave": 20, "flagSpawn": 1},  // 机枪橄榄球僵尸
+	{"zombie": 225, "budgetCost": 35, "rollThreshold": 1200.0, "minWave": 35, "flagSpawn": 0},  // 机枪黑橄榄僵尸
+  ]
+}
+
+//T4
+{
+  "id": "snow_41",
+  "name": "雪地-雪兽",
+  "tier": 4,
+  "maps": ["snow"],
+  "zombies": [
+    {"zombie": 62, "budgetCost": 3, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 小雪兽
+	{"zombie": 56, "budgetCost": 5, "rollThreshold": 1000.0, "minWave": 5, "flagSpawn": 0},  // 雪兽
+  ]
+}
+{
+  "id": "snow_42",
+  "name": "雪地-冰怪",
+  "tier": 4,
+  "maps": ["snow"],
+  "zombies": [
+    {"zombie": 85, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 20, "flagSpawn": 0},  // 蓝冰僵尸
+	{"zombie": 227, "budgetCost": 8, "rollThreshold": 1000.0, "minWave": 10, "flagSpawn": 0},  // 寒冰雪爪僵尸
+  ]
+}
+{
+  "id": "snow_43",
+  "name": "雪地-雪地小队",
+  "tier": 4,
+  "maps": ["snow"],
+  "zombies": [
+    { "zombie": 84, "budgetCost": 2, "rollThreshold": 2000.0, "minWave": 0, "flagSpawn": 5},  // 雪原僵尸
+	{ "zombie": 49, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 2},  // 雪枪僵尸
+	{ "zombie": 50, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 2},  // 雪盾僵尸
+	{ "zombie": 51, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 2},  // 雪叉僵尸
+  ]
+}
+{
+  "id": "snow_44",
+  "name": "雪地-飞碟突击",
+  "tier": 4,
+  "maps": ["snow"],
+  "zombies": [
+    {"zombie": 53, "budgetCost": 12, "rollThreshold": 1000.0, "minWave": 15, "flagSpawn": 1},  // 雪人飞碟僵尸
+
+  ]
+}
+{
+  "id": "pool_41",
+  "name": "泳池-海豚骑士",
+  "tier": 4,
+  "maps": ["pool"],
+  "zombies": [
+    {"zombie": 27, "budgetCost": 5, "rollThreshold": 1500.0, "minWave": 3, "flagSpawn": 0},  // 白鲸骑士
+	{"zombie": 113, "budgetCost": 10, "rollThreshold": 1500.0, "minWave": 10, "flagSpawn": 0},  // 豌豆红鲸骑士
+  ]
+}
+{
+  "id": "pool_42",
+  "name": "泳池-仿生科技",
+  "tier": 4,
+  "maps": ["pool"],
+  "zombies": [
+    {"zombie": 14, "budgetCost": 8, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 机械海豚僵尸
+	{"zombie": 200, "budgetCost": 18, "rollThreshold": 1200.0, "minWave": 20, "flagSpawn": 0},  // 超级机械海豚僵尸
+  ]
+}
+{
+  "id": "pool_43",
+  "name": "泳池-深海守护者",
+  "tier": 4,
+  "maps": ["pool"],
+  "zombies": [
+	{"zombie": 202, "budgetCost": 15, "rollThreshold": 2400.0, "minWave": 10, "flagSpawn": 0},  // 超级三叉戟僵尸
+	{"zombie": 76, "budgetCost": 24, "rollThreshold": 1500.0, "minWave": 10, "flagSpawn": 0},  // 三叉戟巨人僵尸
+	{"zombie": 216, "budgetCost": 15, "rollThreshold": 1800.0, "minWave": 15, "flagSpawn": 0},  // 三叉戟冲车
+  ]
+}
+{
+  "id": "air_41",
+  "name": "空军-重型飞艇",
+  "tier": 4,
+  "zombies": [
+    {"zombie": 26, "budgetCost": 8, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 3},  // 飞艇僵尸
+	{"zombie": 327, "budgetCost": 16, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 1},  // 基洛夫轰炸飞艇
+  ]
+}
+{
+  "id": "air_42",
+  "name": "空军-轻装突入",
+  "tier": 4,
+  "zombies": [
+    {"zombie": 29, "budgetCost": 12, "rollThreshold": 1850.0, "minWave": 8, "flagSpawn": 0},  // 铁桶坚果气球僵尸
+	{"zombie": 119, "budgetCost": 12, "rollThreshold": 1850.0, "minWave": 8, "flagSpawn": 0},  // 铁桶豌豆气球僵尸
+	{"zombie": 250, "budgetCost": 24, "rollThreshold": 1200.0, "minWave": 20, "flagSpawn": 1},  // 超时空气球僵尸
+  ]
+}
+{
+  "id": "common_41",
+  "name": "通用-橄榄球队",
+  "tier": 4,
+  "zombies": [
+	{"zombie": 204, "budgetCost": 25, "rollThreshold": 1500.0, "minWave": 12, "flagSpawn": 0},  // 黑橄榄高坚果僵尸
+	{"zombie": 9, "budgetCost": 6, "rollThreshold": 3000.0, "minWave": 6, "flagSpawn": 3},  // 橄榄球僵尸
+	{"zombie": 109, "budgetCost": 10, "rollThreshold": 2000.0, "minWave": 6, "flagSpawn": 2},  // 橄榄高坚果僵尸
+  ]
+}
+{
+  "id": "common_42",
+  "name": "通用-舞会开场",
+  "tier": 4,
+  "zombies": [
+	{"zombie": 10, "budgetCost": 16, "rollThreshold": 2400.0, "minWave": 15, "flagSpawn": 0},  // 舞王僵尸
+	{"zombie": 201, "budgetCost": 38, "rollThreshold": 1200.0, "minWave": 35, "flagSpawn": 0,},  // 舞王冰车僵尸
+	{"zombie": 207, "budgetCost": 38, "rollThreshold": 1200.0, "minWave": 30, "flagSpawn": 0,},  // 舞王指挥官
+  ]
+}
+{
+  "id": "common_43",
+  "name": "通用-装甲突击",
+  "tier": 4,
+  "zombies": [
+    {"zombie": 210, "budgetCost": 12, "rollThreshold": 800.0, "minWave": 30, "flagSpawn": 0},  // 超级机械保龄球
+	{"zombie": 40, "budgetCost": 6, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 机械保龄球僵尸
+	{"zombie": 216, "budgetCost": 15, "rollThreshold": 1000.0, "minWave": 8, "flagSpawn": 0},  // 三叉戟冲车
+	{"zombie": 201, "budgetCost": 36, "rollThreshold": 500.0, "minWave": 30, "flagSpawn": 0},  // 舞王冰车僵尸
+	{"zombie": 112, "budgetCost": 18, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 0},  // 爆破投篮车僵尸
+  ]
+}
+{
+  "id": "common_45",
+  "name": "通用-重甲军团",
+  "tier": 4,
+  "zombies": [
+    {"zombie": 82, "budgetCost": 16, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 1},  // 铁桶读报僵尸
+	{"zombie": 87, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 8, "flagSpawn": 3},  // 复合路障僵尸
+	{"zombie": 136, "budgetCost": 8, "rollThreshold": 3500.0, "minWave": 15, "flagSpawn": 0},  // 铁桶撑杆僵尸
+	{"zombie": 4, "budgetCost": 4, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 10}  // 铁桶僵尸
+	{"zombie": 114, "budgetCost": 16, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0}  // 武装铁桶豌豆僵尸
+  ]
+}
+{
+  "id": "common_46",
+  "name": "通用-樱桃狂热",
+  "tier": 4,
+  "zombies": [
+    {"zombie": 104, "budgetCost": 20, "rollThreshold": 800.0, "minWave": 20, "flagSpawn": 1},  // 樱桃读报僵尸
+	{"zombie": 101, "budgetCost": 5, "rollThreshold": 2500.0, "minWave": 3, "flagSpawn": 0},  // 樱桃射手僵尸
+	{"zombie": 102, "budgetCost": 16, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 1},  // 超级樱桃射手僵尸
+  ]
+}
+{
+  "id": "common_47",
+  "name": "通用-植物僵尸",
+  "tier": 4,
+  "zombies": [
+	{"zombie": 130, "budgetCost": 8, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 3},  // 机枪射手僵尸
+	{"zombie": 128, "budgetCost": 6, "rollThreshold": 1000.0, "minWave": 1, "flagSpawn": 0},  // 阳光坚果僵尸
+	{"zombie": 102, "budgetCost": 16, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 1},  // 超级樱桃射手僵尸
+	{"zombie": 118, "budgetCost": 10, "rollThreshold": 1200.0, "minWave": 12, "flagSpawn": 1},  // 机枪橄榄球僵尸
+	{"zombie": 52, "budgetCost": 10, "rollThreshold": 1000.0, "minWave": 4, "flagSpawn": 0},  // 超时空豌豆射手僵尸
+  ]
+}
+{
+  "id": "common_48",
+  "name": "通用-正面突破",
+  "tier": 4,
+  "zombies": [
+    {"zombie": 34, "budgetCost": 9, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 瓜跳僵尸
+	{"zombie": 30, "budgetCost": 4, "rollThreshold": 2500.0, "minWave": 5, "flagSpawn": 0},  // 小丑王僵尸
+	{"zombie": 72, "budgetCost": 6, "rollThreshold": 1600.0, "minWave": 20, "flagSpawn": 0},  // 咒梯僵尸
+	{"zombie": 209, "budgetCost": 20, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 2},  // 小丑跳跳王
+	{"zombie": 253, "budgetCost": 15, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 0},  // 黑袍小丑王
+	{"zombie": 89, "budgetCost": 7, "rollThreshold": 1500.0, "minWave": 7, "flagSpawn": 0},  // 红眼僵尸保龄球
+  ]
+}
+{
+  "id": "common_49",
+  "name": "通用-强化巨人海",
+  "tier": 4,
+  "zombies": [
+	{"zombie": 36, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 红眼巨人僵尸
+	{"zombie": 122, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 蓝眼巨人僵尸
+	{"zombie": 123, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 绿眼巨人僵尸
+	{"zombie": 124, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 黄眼巨人僵尸
+  ]
+}
+{
+  "id": "common_414",
+  "name": "通用-机枪橄榄",
+  "tier": 3,
+  "zombies": [
+	{"zombie": 118, "budgetCost": 10, "rollThreshold": 1500.0, "minWave": 12, "flagSpawn": 1},  // 机枪橄榄球僵尸
+	{"zombie": 225, "budgetCost": 35, "rollThreshold": 1000.0, "minWave": 24, "flagSpawn": 0},  // 机枪黑橄榄僵尸
+  ]
+}
+//T5
+{
+  "id": "snow_51",
+  "name": "雪地-雪兽",
+  "tier": 5,
+  "maps": ["snow"],
+  "zombies": [
+    {"zombie": 62, "budgetCost": 3, "rollThreshold": 2500.0, "minWave": 3, "flagSpawn": 0},  // 小雪兽
+	{"zombie": 56, "budgetCost": 5, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0},  // 雪兽
+	{"zombie": 57, "budgetCost": 20, "rollThreshold": 1000.0, "minWave": 25, "flagSpawn": 1},  // 雪兽王
+  ]
+}
+{
+  "id": "snow_52",
+  "name": "雪地-冰怪",
+  "tier": 5,
+  "maps": ["snow"],
+  "zombies": [
+    {"zombie": 248, "budgetCost": 18, "rollThreshold": 1200.0, "minWave": 20, "flagSpawn": 0},  // 黑曜石雪爪僵尸
+	{"zombie": 227, "budgetCost": 8, "rollThreshold": 1500.0, "minWave": 10, "flagSpawn": 0},  // 寒冰雪爪僵尸
+  ]
+}
+{
+  "id": "snow_53",
+  "name": "雪地-雪地小队",
+  "tier": 5,
+  "maps": ["snow"],
+  "zombies": [
+    { "zombie": 84, "budgetCost": 2, "rollThreshold": 3000.0, "minWave": 0, "flagSpawn": 8},  // 雪原僵尸
+	{ "zombie": 49, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 3},  // 雪枪僵尸
+	{ "zombie": 50, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 3},  // 雪盾僵尸
+	{ "zombie": 51, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 3},  // 雪叉僵尸
+  ]
+}
+{
+  "id": "snow_54",
+  "name": "雪地-飞碟突击",
+  "tier": 5,
+  "maps": ["snow"],
+  "zombies": [
+    {"zombie": 53, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 15, "flagSpawn": 2},  // 雪人飞碟僵尸
+	{"zombie": 236, "budgetCost": 20, "rollThreshold": 1000.0, "minWave": 25, "flagSpawn": 1},  // 镭射幽浮僵尸
+
+  ]
+}
+{
+  "id": "pool_51",
+  "name": "泳池-海豚骑士",
+  "tier": 5,
+  "maps": ["pool"],
+  "zombies": [
+    {"zombie": 27, "budgetCost": 5, "rollThreshold": 1500.0, "minWave": 3, "flagSpawn": 0},  // 白鲸骑士
+	{"zombie": 113, "budgetCost": 10, "rollThreshold": 1500.0, "minWave": 10, "flagSpawn": 0},  // 豌豆红鲸骑士
+	{"zombie": 214, "budgetCost": 20, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 0},  // 樱桃机枪红鲸骑士
+  ]
+}
+{
+  "id": "pool_52",
+  "name": "泳池-仿生科技",
+  "tier": 5,
+  "maps": ["pool"],
+  "zombies": [
+    {"zombie": 14, "budgetCost": 8, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 0},  // 机械海豚僵尸
+	{"zombie": 237, "budgetCost": 35, "rollThreshold": 800.0, "minWave": 20, "flagSpawn": 0,},  // 樱桃鲸鱼重艇
+	{"zombie": 200, "budgetCost": 24, "rollThreshold": 1500.0, "minWave": 20, "flagSpawn": 0,},  // 超级机械海豚僵尸
+  ]
+}
+{
+  "id": "pool_53",
+  "name": "泳池-深海守护者",
+  "tier": 5,
+  "maps": ["pool"],
+  "zombies": [
+	{"zombie": 202, "budgetCost": 15, "rollThreshold": 2500.0, "minWave": 10, "flagSpawn": 0},  // 超级三叉戟僵尸
+	{"zombie": 76, "budgetCost": 24, "rollThreshold": 1200.0, "minWave": 10, "flagSpawn": 0},  // 三叉戟巨人僵尸
+	{"zombie": 216, "budgetCost": 15, "rollThreshold": 1500.0, "minWave": 15, "flagSpawn": 0},  // 三叉戟冲车
+	{"zombie": 240, "budgetCost": 48, "rollThreshold": 500.0, "minWave": 35, "flagSpawn": 0},  // 堡垒三叉戟巨人
+  ]
+}
+{
+  "id": "air_51",
+  "name": "空军-重型飞艇",
+  "tier": 5,
+  "zombies": [
+    {"zombie": 328, "budgetCost": 35, "rollThreshold": 1200.0, "minWave": 20, "flagSpawn": 1},  // 基洛夫母舰飞艇
+	{"zombie": 327, "budgetCost": 16, "rollThreshold": 2400.0, "minWave": 5, "flagSpawn": 2},  // 基洛夫轰炸飞艇
+  ]
+}
+{
+  "id": "air_52",
+  "name": "空军-轻装突入",
+  "tier": 5,
+  "zombies": [
+    {"zombie": 29, "budgetCost": 12, "rollThreshold": 1850.0, "minWave": 5, "flagSpawn": 0},  // 铁桶坚果气球僵尸
+	{"zombie": 119, "budgetCost": 12, "rollThreshold": 1850.0, "minWave": 5, "flagSpawn": 0},  // 铁桶豌豆气球僵尸
+	{"zombie": 250, "budgetCost": 24, "rollThreshold": 1200.0, "minWave": 10, "flagSpawn": 1},  // 超时空气球僵尸
+  ]
+}
+{
+  "id": "common_51",
+  "name": "通用-橄榄球队",
+  "tier": 5,
+  "zombies": [
+	{"zombie": 204, "budgetCost": 25, "rollThreshold": 1500.0, "minWave": 12, "flagSpawn": 0},  // 黑橄榄高坚果僵尸
+	{"zombie": 225, "budgetCost": 35, "rollThreshold": 1500.0, "minWave": 20, "flagSpawn": 0},  // 机枪黑橄榄僵尸
+  ]
+}
+{
+  "id": "common_52",
+  "name": "通用-舞会开场",
+  "tier": 5,
+  "zombies": [
+	{"zombie": 201, "budgetCost": 38, "rollThreshold": 1200.0, "minWave": 35, "flagSpawn": 0,},  // 舞王冰车僵尸
+	{"zombie": 207, "budgetCost": 38, "rollThreshold": 1200.0, "minWave": 30, "flagSpawn": 0,},  // 舞王指挥官
+  ]
+}
+{
+  "id": "common_53",
+  "name": "通用-装甲突击",
+  "tier": 5,
+  "zombies": [
+    {"zombie": 210, "budgetCost": 12, "rollThreshold": 1800.0, "minWave": 20, "flagSpawn": 0},  // 超级机械保龄球
+	{"zombie": 40, "budgetCost": 6, "rollThreshold": 2500.0, "minWave": 5, "flagSpawn": 0},  // 机械保龄球僵尸
+	{"zombie": 216, "budgetCost": 15, "rollThreshold": 2000.0, "minWave": 8, "flagSpawn": 0},  // 三叉戟冲车
+	{"zombie": 201, "budgetCost": 36, "rollThreshold": 1200.0, "minWave": 30, "flagSpawn": 0},  // 舞王冰车僵尸
+	{"zombie": 112, "budgetCost": 18, "rollThreshold": 2000.0, "minWave": 20, "flagSpawn": 0},  // 爆破投篮车僵尸
+  ]
+}
+{
+  "id": "common_56",
+  "name": "通用-重甲军团",
+  "tier": 5,
+  "zombies": [
+    {"zombie": 82, "budgetCost": 16, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 1},  // 铁桶读报僵尸
+	{"zombie": 87, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 8, "flagSpawn": 5},  // 复合路障僵尸
+	{"zombie": 136, "budgetCost": 8, "rollThreshold": 3500.0, "minWave": 15, "flagSpawn": 2},  // 铁桶撑杆僵尸
+	{"zombie": 114, "budgetCost": 16, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 2}  // 武装铁桶豌豆僵尸
+	{"zombie": 91, "budgetCost": 10, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 0},  // 橄榄撑杆僵尸
+  ]
+}
+{
+  "id": "common_57",
+  "name": "通用-樱桃狂热",
+  "tier": 5,
+  "zombies": [
+	{"zombie": 104, "budgetCost": 20, "rollThreshold": 1200.0, "minWave": 10, "flagSpawn": 1},  // 樱桃读报僵尸
+	{"zombie": 203, "budgetCost": 20, "rollThreshold": 800.0, "minWave": 35, "flagSpawn": 2},  // 樱桃机枪读报僵尸
+  ]
+}
+{
+  "id": "common_58",
+  "name": "通用-植物僵尸",
+  "tier": 5,
+  "zombies": [
+	{"zombie": 128, "budgetCost": 6, "rollThreshold": 2000.0, "minWave": 1, "flagSpawn": 0},  // 阳光坚果僵尸
+	{"zombie": 129, "budgetCost": 16, "rollThreshold": 1000.0, "minWave": 12, "flagSpawn": 0},  // 阳光帝果僵尸
+	{"zombie": 118, "budgetCost": 10, "rollThreshold": 1200.0, "minWave": 6, "flagSpawn": 1},  // 机枪橄榄球僵尸
+  ]
+}
+{
+  "id": "common_59",
+  "name": "通用-正面突破",
+  "tier": 5,
+  "zombies": [
+    {"zombie": 34, "budgetCost": 9, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 瓜跳僵尸
+	{"zombie": 209, "budgetCost": 20, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 2},  // 小丑跳跳王
+	{"zombie": 253, "budgetCost": 16, "rollThreshold": 1500.0, "minWave": 12, "flagSpawn": 0},  // 黑袍小丑王
+	{"zombie": 208, "budgetCost": 16, "rollThreshold": 1500.0, "minWave": 12, "flagSpawn": 0},  // 千年尸王
+	{"zombie": 90, "budgetCost": 15, "rollThreshold": 1500.0, "minWave": 7, "flagSpawn": 0},  // 红眼僵尸保龄球
+  ]
+}
+{
+  "id": "common_510",
+  "name": "通用-强化巨人海",
+  "tier": 5,
+  "zombies": [
+	{"zombie": 36, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0 ,"mult": 1.5},  // 红眼巨人僵尸
+	{"zombie": 122, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0,"mult": 1.5},  // 蓝眼巨人僵尸
+	{"zombie": 123, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0,"mult": 1.5},  // 绿眼巨人僵尸
+	{"zombie": 124, "budgetCost": 12, "rollThreshold": 1500.0, "minWave": 5, "flagSpawn": 0,"mult": 1.5},  // 黄眼巨人僵尸
+  ]
+}
+//T6
+{
+  "id": "snow_61",
+  "name": "雪原精锐-极地怪物",
+  "tier": 6,
+  "maps": ["snow"],
+  "zombies": [
+    {"zombie": 248, "budgetCost": 35, "rollThreshold": 1800.0, "minWave": 25, "flagSpawn": 1},  // 黑曜石雪爪僵尸
+    {"zombie": 262, "budgetCost": 45, "rollThreshold": 1500.0, "minWave": 35, "flagSpawn": 1},  // 冰封三叉戟僵尸
+	{"zombie": 238, "budgetCost": 48, "rollThreshold": 1350.0, "minWave": 35, "flagSpawn": 1},  // 雪兽骑士僵尸
+    {"zombie": 57, "budgetCost": 30, "rollThreshold": 2000.0, "minWave": 25, "flagSpawn": 1},  // 雪兽王
+	{"zombie": 56, "budgetCost": 5, "rollThreshold": 2500.0, "minWave": 5, "flagSpawn": 0},  // 雪兽
+  ]
+}
+{
+  "id": "snow_62",
+  "name": "雪原精锐-飞碟大军",
+  "tier": 6,
+  "maps": ["snow"],
+  "zombies": [
+    {"zombie": 236, "budgetCost": 16, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 2},  // 镭射幽浮僵尸
+	{"zombie": 245, "budgetCost": 26, "rollThreshold": 1200.0, "minWave": 25, "flagSpawn": 1},  // 特种机械飞碟
+  ]
+}
+{
+  "id": "pool_61",
+  "name": "泳池精锐-仿生科技",
+  "tier": 6,
+  "maps": ["pool"],
+  "zombies": [
+    {"zombie": 200, "budgetCost": 16, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0}  // 超级机械海豚僵尸
+	{"zombie": 312, "budgetCost": 25, "rollThreshold": 1000.0, "minWave": 25, "flagSpawn": 0 ,"mult":0.5},  // 冲锋机械舰艇僵尸
+	{"zombie": 313, "budgetCost": 25, "rollThreshold": 1000.0, "minWave": 25, "flagSpawn": 0 ,"mult":0.5},  // 雷鸣机械潜艇僵尸
+  ]
+}
+{
+  "id": "air_61",
+  "name": "空军精锐-时间机器",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 52, "budgetCost": 4, "rollThreshold": 2000.0, "minWave": 3, "flagSpawn": 3},  // 超时空豌豆射手僵尸
+	{"zombie": 80, "budgetCost": 9, "rollThreshold": 1800.0, "minWave": 5 "flagSpawn": 3},  // 超时空撑杆僵尸
+	{"zombie": 250, "budgetCost": 24, "rollThreshold": 1200.0, "minWave": 10, "flagSpawn": 1},  // 超时空气球僵尸
+  ]
+}
+{
+  "id": "air_62",
+  "name": "空军精锐-遮天蔽日",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 328, "budgetCost": 35, "rollThreshold": 1200.0, "minWave": 20, "flagSpawn": 0},  // 基洛夫母舰飞艇
+	{"zombie": 329, "budgetCost": 50, "rollThreshold": 500.0, "minWave": 40, "flagSpawn": 0 ,"mult":0.2},  // 航空引导者飞艇
+  ]
+}
+{
+  "id": "common_61",
+  "name": "通用精锐-装甲闪击战",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 216, "budgetCost": 15, "rollThreshold": 3000.0, "minWave": 8, "flagSpawn": 0},  // 三叉戟冲车
+	{"zombie": 201, "budgetCost": 36, "rollThreshold": 1200.0, "minWave": 30, "flagSpawn": 0},  // 舞王冰车僵尸
+	{"zombie": 112, "budgetCost": 18, "rollThreshold": 2000.0, "minWave": 20, "flagSpawn": 0},  // 爆破投篮车僵尸
+  ]
+}
+{
+  "id": "common_62",
+  "name": "通用精锐-末日轰鸣",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 104, "budgetCost": 20, "rollThreshold": 2500.0, "minWave": 10, "flagSpawn": 0},  // 樱桃读报僵尸
+	{"zombie": 203, "budgetCost": 35, "rollThreshold": 1800.0, "minWave": 20, "flagSpawn": 1},  // 樱桃机枪读报僵尸
+	{"zombie": 242, "budgetCost": 35, "rollThreshold": 1800.0, "minWave": 20, "flagSpawn": 1},  // 毁灭机枪读报僵尸
+  ]
+}
+{
+  "id": "common_63",
+  "name": "通用精锐-巨型战象",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 336, "budgetCost": 16, "rollThreshold": 2400.0, "minWave": 12, "flagSpawn": 0},  // 黑橄榄战象
+	{"zombie": 337, "budgetCost": 32, "rollThreshold": 1500.0, "minWave": 30, "flagSpawn": 0},  // 黑橄榄武装战象
+  ]
+}
+{
+  "id": "common_64",
+  "name": "通用精锐-阿尔法突击",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 226, "budgetCost": 65, "rollThreshold": 1000.0, "minWave": 25, "flagSpawn": 2,},  // 见习阿尔法小队
+	{"zombie": 246, "budgetCost": 105, "rollThreshold": 500.0, "minWave": 45, "flagSpawn": 1, "mult":0.5},  // 阿尔法狙击手
+  ]
+}
+{
+  "id": "common_65",
+  "name": "通用精锐-黑橄榄军团",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 251, "budgetCost": 0, "rollThreshold": 0.0, "minWave": 30, "flagSpawn": 1},  // 黑橄榄骑兵僵尸
+	{"zombie": 252, "budgetCost": 0, "rollThreshold": 0.0, "minWave": 10, "flagSpawn": 2},  // 机枪黑橄榄骑兵团长
+	{"zombie": 225, "budgetCost": 25, "rollThreshold": 0.0, "minWave": 10, "flagSpawn": 2},  // 机枪黑橄榄僵尸
+	{"zombie": 204, "budgetCost": 25, "rollThreshold": 0.0, "minWave": 10, "flagSpawn": 2},  // 黑橄榄高坚果僵尸
+  ]
+}
+{
+  "id": "common_66",
+  "name": "通用精锐-爆炸艺术",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 34, "budgetCost": 9, "rollThreshold": 2000.0, "minWave": 5, "flagSpawn": 0},  // 瓜跳僵尸
+	{"zombie": 209, "budgetCost": 20, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 2},  // 小丑跳跳王
+	{"zombie": 253, "budgetCost": 15, "rollThreshold": 1200.0, "minWave": 15, "flagSpawn": 0},  // 黑袍小丑王
+  ]
+}
+{
+  "id": "common_67",
+  "name": "通用精锐-诡异复苏",
+  "tier": 6,
+  "zombies": [
+    {"zombie": 213, "budgetCost": 10, "rollThreshold": 2500.0, "minWave": 5, "flagSpawn": 0},  // 黑曜石小鬼僵尸
+	{"zombie": 208, "budgetCost": 24, "rollThreshold": 1000.0, "minWave": 20, "flagSpawn": 0},  // 千年尸王
+  ]
+}
